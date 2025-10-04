@@ -400,10 +400,16 @@ radius = 6.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_djydg"]
 radius = 3.0
 
+<<<<<<< HEAD
 [node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("hit_component")]
 script = ExtResource("1_6avc5")
 current_tool = 1
 hit_component = NodePath("HitComponent")
+=======
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_6avc5")
+current_tool = 1
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 position = Vector2(0, -8)
@@ -446,6 +452,10 @@ Player = NodePath("../..")
 animated_sprite_2d = NodePath("../../AnimatedSprite2D")
 
 [node name="HitComponent" parent="." instance=ExtResource("10_3xnwo")]
+<<<<<<< HEAD
+=======
+collision_layer = 16
+>>>>>>> 5e5909037d0a740166fa035625a522c59f7d5bd4
 
 [node name="HitComponentCollisionShape2D" type="CollisionShape2D" parent="HitComponent"]
 shape = SubResource("CircleShape2D_djydg")
